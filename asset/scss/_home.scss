@@ -1,0 +1,47 @@
+.digital-section {
+    .digital {
+        .digital-content {
+            h1 {
+                width: 80%;
+                font-size: 54px;
+                font-weight: 600;
+                margin: 35px 0px 25px;
+            }
+            p {
+                font-size: 22px;
+                margin-bottom: 35px;
+            }
+            a {
+                border-radius: 30px;
+                display: inline-block;
+                font-size: 17px;
+                color: white;
+                padding: 13px 28px;
+                background-color: #5eb9f0;
+                transition: all 0.3s ease;
+                &:hover {
+                    transform: translateY(-10px);
+                }
+            }
+        }
+        .digital-img {
+            width: 723px;
+            height: 505px;
+            img {
+                width: 100%;
+                height: 100%;
+                object-fit: contain;
+            }
+        }
+    }
+}
+
+.stores-slider {
+    .store-slider {
+        img {
+            width: 1588px;
+            height: 37px;
+            object-fit: contain;
+        }
+    }
+}
